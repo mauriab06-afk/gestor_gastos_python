@@ -12,7 +12,7 @@ Aplicacion de consola desarrollada para la administracion de gastos e ingresos
 -Reportes por categoria
 -Graficas con Matplotlib
 
-##Tecnoligias
+##Tecnologias
 
 -Python
 -SQLite
